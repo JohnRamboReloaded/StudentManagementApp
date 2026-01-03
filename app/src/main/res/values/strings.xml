@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">StudentManagementApp</string>
+    <string name="add_student">Add student</string>
+</resources>
